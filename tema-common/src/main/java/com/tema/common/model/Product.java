@@ -1,0 +1,58 @@
+package com.tema.common.model;
+
+import java.math.BigDecimal;
+import java.sql.Timestamp;
+
+public class Product {
+    private int id;
+    private int merchantId;
+    private int categoryId;
+    private String nama;
+    private String deskripsi;
+    private BigDecimal harga;
+    private int stok;
+    private String gambarPath;
+    private Timestamp createdAt;
+
+    public Product() {}
+
+    public Product(int id, int merchantId, int categoryId, String nama, String deskripsi,
+                    BigDecimal harga, int stok, String gambarPath, Timestamp createdAt) {
+        this.id = id;
+        this.merchantId = merchantId;
+        this.categoryId = categoryId;
+        this.nama = nama;
+        this.deskripsi = deskripsi;
+        this.harga = harga;
+        this.stok = stok;
+        this.gambarPath = gambarPath;
+        this.createdAt = createdAt;
+    }
+
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+
+    public int getMerchantId() { return merchantId; }
+    public void setMerchantId(int merchantId) { this.merchantId = merchantId; }
+
+    public int getCategoryId() { return categoryId; }
+    public void setCategoryId(int categoryId) { this.categoryId = categoryId; }
+
+    public String getNama() { return nama; }
+    public void setNama(String nama) { this.nama = nama; }
+
+    public String getDeskripsi() { return deskripsi; }
+    public void setDeskripsi(String deskripsi) { this.deskripsi = deskripsi; }
+
+    public BigDecimal getHarga() { return harga; }
+    public void setHarga(BigDecimal harga) { this.harga = harga; }
+
+    public int getStok() { return stok; }
+    public void setStok(int stok) { this.stok = stok; }
+
+    public String getGambarPath() { return gambarPath; }
+    public void setGambarPath(String gambarPath) { this.gambarPath = gambarPath; }
+
+    public Timestamp getCreatedAt() { return createdAt; }
+    public void setCreatedAt(Timestamp createdAt) { this.createdAt = createdAt; }
+}
